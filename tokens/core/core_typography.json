@@ -147,7 +147,7 @@
             },
             "fontWeight": "thin",
             "letterSpacing": {
-              "value": 0,
+              "value": 3,
               "unit": "px"
             },
             "lineHeight": 0.2
