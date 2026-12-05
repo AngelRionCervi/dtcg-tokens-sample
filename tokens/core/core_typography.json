@@ -106,6 +106,43 @@
         "value": 2,
         "unit": "rem"
       }
+    },
+    "composite": {
+      "body": {
+        "bold": {
+          "$type": "typography",
+          "$value": {
+            "fontFamily": "Arial",
+            "fontSize": "{fontSizes.200}",
+            "fontWeight": "bold",
+            "lineHeight": "{lineHeights.normal}",
+            "letterSpacing": "{letterSpacings.normal}"
+          }
+        },
+        "regular": {
+          "$type": "typography",
+          "$value": {
+            "fontFamily": "Arial",
+            "fontSize": "{fontSizes.200}",
+            "fontWeight": 400,
+            "lineHeight": 1.4,
+            "letterSpacing": "{letterSpacings.normal}"
+          }
+        },
+        "wtf": {
+          "$type": "typography",
+          "$value": {
+            "fontFamily": ["Comic Sans"],
+            "fontSize": {
+              "value": 99,
+              "unit": "px"
+            },
+            "fontWeight": "thin",
+            "lineHeight": 0.2,
+            "letterSpacing": 0.1
+          }
+        }
+      }
     }
   }
 }
