@@ -6,11 +6,19 @@
     },
     "helvetica": {
       "$type": "fontFamily",
-      "$value": ["Helvetica", "Arial", "sans-serif"]
+      "$value": [
+        "Helvetica",
+        "Arial",
+        "sans-serif"
+      ]
     },
     "inter": {
       "$type": "fontFamily",
-      "$value": ["Inter", "Arial", "sans-serif"]
+      "$value": [
+        "Inter",
+        "Arial",
+        "sans-serif"
+      ]
     }
   },
   "fontSizes": {
@@ -132,17 +140,17 @@
         "wtf": {
           "$type": "typography",
           "$value": {
-            "fontFamily": ["Comic Sans"],
+            "fontFamily": "Comic Sans",
             "fontSize": {
               "value": 99,
               "unit": "px"
             },
             "fontWeight": "thin",
-            "lineHeight": 0.2,
             "letterSpacing": {
-              "value": 0.1,
-              "unit": "em"
-            }
+              "value": 0,
+              "unit": "px"
+            },
+            "lineHeight": 0.2
           }
         }
       }
