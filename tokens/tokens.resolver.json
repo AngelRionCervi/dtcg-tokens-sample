@@ -33,6 +33,9 @@
         },
         {
           "$ref": "./core/core_shadow.json"
+        },
+        {
+          "$ref": "./core/core_transition.json"
         }
       ]
     },
