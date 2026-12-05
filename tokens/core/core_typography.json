@@ -139,7 +139,10 @@
             },
             "fontWeight": "thin",
             "lineHeight": 0.2,
-            "letterSpacing": 0.1
+            "letterSpacing": {
+              "value": 0.1,
+              "unit": "em"
+            }
           }
         }
       }
