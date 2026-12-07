@@ -21,7 +21,7 @@
     "ease-out-back": {
       "$type": "cubicBezier",
       "$value": [
-        0.3,
+        0.31,
         0,
         1,
         1
