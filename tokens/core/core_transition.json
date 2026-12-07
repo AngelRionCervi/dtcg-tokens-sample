@@ -12,7 +12,7 @@
     "ease-out": {
       "$type": "cubicBezier",
       "$value": [
-        0.03,
+        0.04,
         0,
         0.58,
         1
