@@ -43,6 +43,47 @@
       "sources": [
         {
           "$ref": "./common.json"
+        },
+        {
+          "inlineColors": {
+            "red500_inline": {
+              "$type": "color",
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [0.9, 0.1, 0.1]
+              }
+            },
+            "green500_inline": {
+              "$type": "color",
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [0.1, 0.9, 0.1]
+              }
+            },
+            "yellow500_inline": {
+              "$type": "color",
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [0.9, 0.9, 0.1]
+              }
+            },
+            "yellower_inline": {
+              "yellooo": {
+                "$type": "color",
+                "$value": {
+                  "colorSpace": "srgb",
+                  "components": [0.95, 0.95, 0.1]
+                }
+              },
+              "yelloooDarker": {
+                "$type": "color",
+                "$value": {
+                  "colorSpace": "srgb",
+                  "components": [0.8, 0.8, 0.05]
+                }
+              }
+            }
+          }
         }
       ]
     }
@@ -75,6 +116,22 @@
           },
           {
             "$ref": "./mode-size/xs/typography.json"
+          },
+          {
+            "space300_xs_inline": {
+              "$type": "dimension",
+              "$value": {
+                "value": 10,
+                "unit": "px"
+              }
+            },
+            "space400_xs_inline": {
+              "$type": "dimension",
+              "$value": {
+                "value": 12,
+                "unit": "px"
+              }
+            }
           }
         ],
         "md": [
