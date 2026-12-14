@@ -72,68 +72,8 @@
       }
     }
   },
-  "s": {
-    "$type": "color",
-    "$value": {
-      "colorSpace": "srgb",
-      "components": [
-        0.7529411764705882,
-        0.0392156862745098,
-        0.0392156862745098
-      ],
-      "alpha": 1
-    }
-  },
   "ed": {
-    "gh": {
-      "h": {
-        "$type": "gradient",
-        "$value": [
-          {
-            "color": {
-              "colorSpace": "srgb",
-              "components": [
-                0,
-                0,
-                0
-              ],
-              "alpha": 1
-            },
-            "position": 0
-          },
-          {
-            "color": {
-              "colorSpace": "srgb",
-              "components": [
-                0.9019607843137255,
-                0.1843137254901961,
-                0.1843137254901961
-              ],
-              "alpha": 1
-            },
-            "position": 1
-          }
-        ],
-        "$extensions": {
-          "com.studio-token": {
-            "gradient": {
-              "angle": 90
-            }
-          }
-        }
-      }
-    }
+    "gh": {}
   },
-  "d": {
-    "$type": "color",
-    "$value": {
-      "colorSpace": "srgb",
-      "components": [
-        0.796078431372549,
-        0.6823529411764706,
-        0.6823529411764706
-      ],
-      "alpha": 1
-    }
-  }
+  "ohoho": {}
 }
