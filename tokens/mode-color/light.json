@@ -34,21 +34,33 @@
         {
           "color": {
             "colorSpace": "srgb",
-            "components": [1, 0, 1]
+            "components": [
+              1,
+              0,
+              1
+            ]
           },
           "position": 0
         },
         {
           "color": {
             "colorSpace": "srgb",
-            "components": [1, 0, 0]
+            "components": [
+              1,
+              0,
+              0
+            ]
           },
           "position": 0.5
         },
         {
           "color": {
             "colorSpace": "srgb",
-            "components": [0.4, 0, 1]
+            "components": [
+              0.4,
+              0,
+              1
+            ]
           },
           "position": 1
         }
@@ -68,14 +80,22 @@
         {
           "color": {
             "colorSpace": "srgb",
-            "components": [1, 1, 0]
+            "components": [
+              1,
+              1,
+              0
+            ]
           },
           "position": 0
         },
         {
           "color": {
             "colorSpace": "srgb",
-            "components": [0, 1, 1]
+            "components": [
+              0,
+              1,
+              1
+            ]
           },
           "position": 0.7
         },
