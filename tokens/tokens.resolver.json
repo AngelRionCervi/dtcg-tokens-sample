@@ -20,22 +20,22 @@
     "core": {
       "sources": [
         {
-          "$ref": "./core/core_color.json"
+          "$ref": "core/core_color.json"
         },
         {
-          "$ref": "./core/core_dimension.json"
+          "$ref": "core/core_transition.json"
         },
         {
-          "$ref": "./core/core_typography.json"
+          "$ref": "core/core_dimension.json"
         },
         {
-          "$ref": "./core/core_gradients.json"
+          "$ref": "core/core_typography.json"
         },
         {
-          "$ref": "./core/core_shadow.json"
+          "$ref": "core/core_gradients.json"
         },
         {
-          "$ref": "./core/core_transition.json"
+          "$ref": "core/core_shadow.json"
         }
       ]
     },
