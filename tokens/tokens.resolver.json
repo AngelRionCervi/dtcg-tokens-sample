@@ -20,7 +20,7 @@
     "core": {
       "sources": [
         {
-          "$ref": "core/core_colorddqsd.json"
+          "$ref": "core/core_color.json"
         },
         {
           "$ref": "core/core_transition.json"
